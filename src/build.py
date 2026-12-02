@@ -4,7 +4,11 @@
 Usage:  python3 src/build.py            # default (graphite) pack + every colour theme
         python3 src/build.py graphite   # only some themes
 
-Output: dist/com.tiroxe.carmechanic[.<theme>].streamDeckIconPack
+Output: dist/Car-Mechanic-Icons-Graphite.streamDeckIconPack (default)
+        dist/Car-Mechanic-Icons-Theme-<Name>.streamDeckIconPack
+
+The default theme is named so it sorts first in GitHub release assets
+(GitHub always lists them alphabetically).
 
 The default pack is packaged from the repository as it is. Each colour theme
 is generated into a temporary folder, with its own pack ID and name so that
@@ -45,7 +49,7 @@ def package(pack_dir, pack_id, out_name):
 
 def build_theme(theme):
     if theme == "graphite":
-        package(ROOT, "com.tiroxe.carmechanic.sdIconPack", "com.tiroxe.carmechanic.streamDeckIconPack")
+        package(ROOT, "com.tiroxe.carmechanic.sdIconPack", "Car-Mechanic-Icons-Graphite.streamDeckIconPack")
         return
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run([sys.executable, os.path.join(SRC, "generate.py"),
@@ -57,7 +61,8 @@ def build_theme(theme):
             json.dump(manifest, f, indent=2, ensure_ascii=False)
         previews.main(tmp)
         pack_id = f"com.tiroxe.carmechanic.{theme}"
-        package(tmp, pack_id + ".sdIconPack", pack_id + ".streamDeckIconPack")
+        package(tmp, pack_id + ".sdIconPack",
+                f"Car-Mechanic-Icons-Theme-{theme.capitalize()}.streamDeckIconPack")
 
 
 def main():

@@ -41,7 +41,7 @@ Each theme is a separate pack, so you can install several side by side.
 
 ### Recommended: one-click install
 1. Download the pack(s) you want from the [Releases](https://github.com/Tiroxe/car-mechanic-streamdeck-icons/releases) page:
-   `com.tiroxe.carmechanic.streamDeckIconPack` (Graphite) or `com.tiroxe.carmechanic.<theme>.streamDeckIconPack`.
+   `Car-Mechanic-Icons-Graphite.streamDeckIconPack` (default theme) or `Car-Mechanic-Icons-Theme-<Name>.streamDeckIconPack`.
 2. Double-click it: Stream Deck installs the pack.
 
 ### Manual (Windows, Graphite theme)
