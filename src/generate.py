@@ -307,12 +307,20 @@ G["Fuel_Canister"] = (p("M42 54 L58 38 L80 38 L80 28 L94 28 L94 40 L104 50 L104 
                         W, 6, DIM)
                       + p("M58 38 L58 54 L42 54", W, 5)
                       + p("M73 74 Q60 90 60 98 A13 13 0 0 0 86 98 Q86 90 73 74 Z", AMBER, 4, AMBER))
-G["Fuel_Nozzle"] = (p("M38 44 L92 44 L108 58 L108 70 L92 70 L86 64 L58 64 L58 98 "
-                      "Q58 110 46 110 L38 110 Z", W, 6, DIM)
-                    + p("M106 52 L126 66", W, 7)
-                    + p("M58 70 L64 86 L86 86", W, 6)
-                    + p("M38 58 Q16 80 26 118", W, 6)
-                    + p("M128 78 Q122 88 128 94 Q134 88 128 78 Z", AMBER, 3, AMBER))
+G["Fuel_Nozzle"] = (
+    # nozzle head
+    rect(30, 36, 70, 24, 10, W, 6, DIM)
+    # spout: straight out, then angled down
+    + p("M100 46 L114 46 Q119 46 121 51 L127 70", W, 8)
+    # grip
+    + p("M38 60 L34 98 Q33 108 43 108 L52 108 Q60 108 60 100 L62 60", W, 6, DIM)
+    # trigger guard and lever
+    + p("M62 80 L86 80 Q94 80 94 72 L94 60", W, 6)
+    + p("M68 64 L82 70", AMBER, 6)
+    # hose leaving the bottom of the grip
+    + p("M46 108 Q46 126 66 126 L110 126", W, 6)
+    # drop
+    + p("M127 80 Q121 90 121 94 A6 6 0 0 0 133 94 Q133 90 127 80 Z", AMBER, 3, AMBER))
 G["Fuel_Pump"] = (rect(30, 24, 52, 92, 7, W, 6, DIM)
                   + rect(40, 34, 32, 22, 3, W, 4, GREEN)
                   + p("M22 118 L92 118", W, 7)

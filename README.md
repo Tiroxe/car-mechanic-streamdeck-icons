@@ -92,7 +92,3 @@ who publishes and maintains the pack. The generator in `src/` was written the sa
 
 Missing an icon for your sim or your car? Open an [issue](https://github.com/Tiroxe/car-mechanic-streamdeck-icons/issues)
 or a [pull request](https://github.com/Tiroxe/car-mechanic-streamdeck-icons/pulls).
-
-## 📫 Contact
-
-[Tiroxe on X](https://twitter.com/tiroxe)
