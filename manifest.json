@@ -1,0 +1,10 @@
+{
+  "Name": "Car & Mechanic - Icon Pack",
+  "Version": "1.0.0",
+  "Description": "231 original sim racing and car icons for Stream Deck: driving aids with +/- and on/off states, MFD navigation, pit stop and tire strategy, cameras, quick chat, race flags, lights with on/off states, 13 blinking animated warning lights, blank button-box keys and more. Available in 6 colour themes. Icons designed and generated with Claude (Anthropic AI). Licence CC BY-NC 4.0.",
+  "Author": "Tiroxe",
+  "URL": "https://github.com/Tiroxe/car-mechanic-streamdeck-icons",
+  "Icon": "icon.png",
+  "License": "license.txt",
+  "Tags": "car, sim racing, racing, button box, dashboard, pit stop, mfd, acc, iracing, le mans ultimate, mechanic"
+}

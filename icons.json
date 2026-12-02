@@ -1,0 +1,2488 @@
+[
+  {
+    "path": "ABS.png",
+    "name": "ABS",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "ABS_On.png",
+    "name": "ABS (on)",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "ABS_Off.png",
+    "name": "ABS (off)",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "ABS_Plus.png",
+    "name": "ABS +",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "ABS_Minus.png",
+    "name": "ABS −",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "ESP.png",
+    "name": "ESP / Stability Control",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "ESP_On.png",
+    "name": "ESP / Stability Control (on)",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "ESP_Off.png",
+    "name": "ESP / Stability Control (off)",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "ESP_Plus.png",
+    "name": "ESP / Stability Control +",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "ESP_Minus.png",
+    "name": "ESP / Stability Control −",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Brake_Warning.png",
+    "name": "Brake Warning",
+    "tags": [
+      "car",
+      "brake",
+      "warning",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "Parking_Brake.png",
+    "name": "Parking Brake",
+    "tags": [
+      "car",
+      "handbrake",
+      "parking",
+      "brake",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "Bulb_Failure.png",
+    "name": "Bulb Failure",
+    "tags": [
+      "car",
+      "light",
+      "bulb",
+      "warning",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "Traction_Control.png",
+    "name": "Traction Control",
+    "tags": [
+      "car",
+      "tc",
+      "traction",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "Traction_Control_On.png",
+    "name": "Traction Control (on)",
+    "tags": [
+      "car",
+      "tc",
+      "traction",
+      "dashboard",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "Traction_Control_Off.png",
+    "name": "Traction Control (off)",
+    "tags": [
+      "car",
+      "tc",
+      "traction",
+      "dashboard",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Traction_Control_Plus.png",
+    "name": "Traction Control +",
+    "tags": [
+      "car",
+      "tc",
+      "traction",
+      "dashboard",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Traction_Control_Minus.png",
+    "name": "Traction Control −",
+    "tags": [
+      "car",
+      "tc",
+      "traction",
+      "dashboard",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Battery.png",
+    "name": "Battery",
+    "tags": [
+      "car",
+      "battery",
+      "electric"
+    ]
+  },
+  {
+    "path": "Jumper_Cables.png",
+    "name": "Jumper Cables",
+    "tags": [
+      "car",
+      "battery",
+      "cable",
+      "jump"
+    ]
+  },
+  {
+    "path": "Airflow_Face_Feet.png",
+    "name": "Airflow Face & Feet",
+    "tags": [
+      "car",
+      "climate",
+      "airflow",
+      "hvac"
+    ]
+  },
+  {
+    "path": "Airflow_Feet.png",
+    "name": "Airflow Feet",
+    "tags": [
+      "car",
+      "climate",
+      "airflow",
+      "hvac"
+    ]
+  },
+  {
+    "path": "Airflow_Face.png",
+    "name": "Airflow Face",
+    "tags": [
+      "car",
+      "climate",
+      "airflow",
+      "hvac"
+    ]
+  },
+  {
+    "path": "Air_Recirculation.png",
+    "name": "Air Recirculation",
+    "tags": [
+      "car",
+      "climate",
+      "air",
+      "recirculation"
+    ]
+  },
+  {
+    "path": "Fresh_Air.png",
+    "name": "Fresh Air",
+    "tags": [
+      "car",
+      "climate",
+      "air",
+      "outside"
+    ]
+  },
+  {
+    "path": "Airbag.png",
+    "name": "Airbag",
+    "tags": [
+      "car",
+      "safety",
+      "airbag"
+    ]
+  },
+  {
+    "path": "Antenna.png",
+    "name": "Antenna",
+    "tags": [
+      "car",
+      "antenna",
+      "signal",
+      "radio"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Left_On.png",
+    "name": "Turn Signal Left (on)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "left",
+      "arrow",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Left_Off.png",
+    "name": "Turn Signal Left (off)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "left",
+      "arrow",
+      "off"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Right_On.png",
+    "name": "Turn Signal Right (on)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "right",
+      "arrow",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Right_Off.png",
+    "name": "Turn Signal Right (off)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "right",
+      "arrow",
+      "off"
+    ]
+  },
+  {
+    "path": "Child_Seat.png",
+    "name": "Child Seat",
+    "tags": [
+      "car",
+      "safety",
+      "child",
+      "seat"
+    ]
+  },
+  {
+    "path": "Background.png",
+    "name": "Background (blank)",
+    "tags": [
+      "car",
+      "background",
+      "blank"
+    ]
+  },
+  {
+    "path": "Brake.png",
+    "name": "Brake",
+    "tags": [
+      "car",
+      "brake",
+      "disc",
+      "bias"
+    ]
+  },
+  {
+    "path": "Brake_Plus.png",
+    "name": "Brake +",
+    "tags": [
+      "car",
+      "brake",
+      "disc",
+      "bias",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Brake_Minus.png",
+    "name": "Brake −",
+    "tags": [
+      "car",
+      "brake",
+      "disc",
+      "bias",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Camera.png",
+    "name": "Camera",
+    "tags": [
+      "car",
+      "camera",
+      "replay",
+      "view"
+    ]
+  },
+  {
+    "path": "Camera_Plus.png",
+    "name": "Camera +",
+    "tags": [
+      "car",
+      "camera",
+      "replay",
+      "view",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Camera_Minus.png",
+    "name": "Camera −",
+    "tags": [
+      "car",
+      "camera",
+      "replay",
+      "view",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Car.png",
+    "name": "Car (top view)",
+    "tags": [
+      "car",
+      "vehicle"
+    ]
+  },
+  {
+    "path": "Chassis.png",
+    "name": "Chassis",
+    "tags": [
+      "car",
+      "chassis",
+      "frame"
+    ]
+  },
+  {
+    "path": "Seat_Heating.png",
+    "name": "Seat Heating",
+    "tags": [
+      "car",
+      "seat",
+      "heating",
+      "climate"
+    ]
+  },
+  {
+    "path": "Convertible.png",
+    "name": "Convertible",
+    "tags": [
+      "car",
+      "convertible",
+      "roof"
+    ]
+  },
+  {
+    "path": "Door_Front.png",
+    "name": "Front Door",
+    "tags": [
+      "car",
+      "door",
+      "front"
+    ]
+  },
+  {
+    "path": "Door_Rear.png",
+    "name": "Rear Door",
+    "tags": [
+      "car",
+      "door",
+      "rear"
+    ]
+  },
+  {
+    "path": "Engine.png",
+    "name": "Engine",
+    "tags": [
+      "car",
+      "engine",
+      "motor",
+      "check engine"
+    ]
+  },
+  {
+    "path": "Engine_Plus.png",
+    "name": "Engine +",
+    "tags": [
+      "car",
+      "engine",
+      "motor",
+      "check engine",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Engine_Minus.png",
+    "name": "Engine −",
+    "tags": [
+      "car",
+      "engine",
+      "motor",
+      "check engine",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Exhaust.png",
+    "name": "Exhaust",
+    "tags": [
+      "car",
+      "exhaust",
+      "muffler"
+    ]
+  },
+  {
+    "path": "Fan_1.png",
+    "name": "Fan 1",
+    "tags": [
+      "car",
+      "fan",
+      "climate",
+      "cooling"
+    ]
+  },
+  {
+    "path": "Fan_2.png",
+    "name": "Fan 2",
+    "tags": [
+      "car",
+      "fan",
+      "climate",
+      "cooling"
+    ]
+  },
+  {
+    "path": "Jerrycan.png",
+    "name": "Jerrycan",
+    "tags": [
+      "car",
+      "fuel",
+      "gasoline",
+      "jerrycan"
+    ]
+  },
+  {
+    "path": "Fuel_Canister.png",
+    "name": "Fuel Canister",
+    "tags": [
+      "car",
+      "fuel",
+      "gasoline",
+      "canister"
+    ]
+  },
+  {
+    "path": "Fuel_Nozzle.png",
+    "name": "Fuel Nozzle",
+    "tags": [
+      "car",
+      "fuel",
+      "refuel",
+      "pit"
+    ]
+  },
+  {
+    "path": "Fuel_Pump.png",
+    "name": "Fuel Pump",
+    "tags": [
+      "car",
+      "fuel",
+      "station",
+      "refuel"
+    ]
+  },
+  {
+    "path": "Fuel_Pump_Plus.png",
+    "name": "Fuel Pump +",
+    "tags": [
+      "car",
+      "fuel",
+      "station",
+      "refuel",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Fuel_Pump_Minus.png",
+    "name": "Fuel Pump −",
+    "tags": [
+      "car",
+      "fuel",
+      "station",
+      "refuel",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Gearbox_Automatic.png",
+    "name": "Automatic Gearbox",
+    "tags": [
+      "car",
+      "gearbox",
+      "automatic",
+      "prnd"
+    ]
+  },
+  {
+    "path": "Gearbox_Manual.png",
+    "name": "Manual Gearbox",
+    "tags": [
+      "car",
+      "gearbox",
+      "manual",
+      "h-pattern"
+    ]
+  },
+  {
+    "path": "Gear_Shift_Indicator.png",
+    "name": "Gear Shift Indicator",
+    "tags": [
+      "car",
+      "gearbox",
+      "shift"
+    ]
+  },
+  {
+    "path": "Gear_Lever.png",
+    "name": "Gear Lever",
+    "tags": [
+      "car",
+      "gearbox",
+      "shifter",
+      "lever"
+    ]
+  },
+  {
+    "path": "Gear_Lever_Sequential.png",
+    "name": "Sequential Shifter",
+    "tags": [
+      "car",
+      "gearbox",
+      "sequential",
+      "shifter"
+    ]
+  },
+  {
+    "path": "Timing_Belt.png",
+    "name": "Timing Belt",
+    "tags": [
+      "car",
+      "belt",
+      "pulley",
+      "engine"
+    ]
+  },
+  {
+    "path": "Tools.png",
+    "name": "Tools",
+    "tags": [
+      "car",
+      "tools",
+      "wrench",
+      "screwdriver",
+      "setup"
+    ]
+  },
+  {
+    "path": "Horn.png",
+    "name": "Horn",
+    "tags": [
+      "car",
+      "horn",
+      "klaxon"
+    ]
+  },
+  {
+    "path": "Horn_2.png",
+    "name": "Horn 2",
+    "tags": [
+      "car",
+      "horn",
+      "klaxon"
+    ]
+  },
+  {
+    "path": "Key.png",
+    "name": "Key",
+    "tags": [
+      "car",
+      "key",
+      "ignition"
+    ]
+  },
+  {
+    "path": "Key_Fob.png",
+    "name": "Key Fob",
+    "tags": [
+      "car",
+      "key",
+      "remote",
+      "lock"
+    ]
+  },
+  {
+    "path": "Car_Lift.png",
+    "name": "Car Lift",
+    "tags": [
+      "car",
+      "lift",
+      "garage",
+      "jack"
+    ]
+  },
+  {
+    "path": "Car_Lift_Post.png",
+    "name": "Post Lift",
+    "tags": [
+      "car",
+      "lift",
+      "garage"
+    ]
+  },
+  {
+    "path": "Scissor_Jack.png",
+    "name": "Scissor Jack",
+    "tags": [
+      "car",
+      "jack",
+      "lift",
+      "pit"
+    ]
+  },
+  {
+    "path": "Fog_Lights_On.png",
+    "name": "Fog Lights (on)",
+    "tags": [
+      "car",
+      "lights",
+      "fog",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Fog_Lights_Off.png",
+    "name": "Fog Lights (off)",
+    "tags": [
+      "car",
+      "lights",
+      "fog",
+      "off"
+    ]
+  },
+  {
+    "path": "High_Beam_On.png",
+    "name": "High Beam (on)",
+    "tags": [
+      "car",
+      "lights",
+      "high beam",
+      "headlight",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "High_Beam_Off.png",
+    "name": "High Beam (off)",
+    "tags": [
+      "car",
+      "lights",
+      "high beam",
+      "headlight",
+      "off"
+    ]
+  },
+  {
+    "path": "Low_Beam_On.png",
+    "name": "Low Beam (on)",
+    "tags": [
+      "car",
+      "lights",
+      "low beam",
+      "headlight",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Low_Beam_Off.png",
+    "name": "Low Beam (off)",
+    "tags": [
+      "car",
+      "lights",
+      "low beam",
+      "headlight",
+      "off"
+    ]
+  },
+  {
+    "path": "Light_Bulb_On.png",
+    "name": "Light Bulb (on)",
+    "tags": [
+      "car",
+      "light",
+      "bulb",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Light_Bulb_Off.png",
+    "name": "Light Bulb (off)",
+    "tags": [
+      "car",
+      "light",
+      "bulb",
+      "off"
+    ]
+  },
+  {
+    "path": "Map.png",
+    "name": "Map",
+    "tags": [
+      "car",
+      "map",
+      "navigation"
+    ]
+  },
+  {
+    "path": "Map_Plus.png",
+    "name": "Map +",
+    "tags": [
+      "car",
+      "map",
+      "navigation",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Map_Minus.png",
+    "name": "Map −",
+    "tags": [
+      "car",
+      "map",
+      "navigation",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Oil_Pressure.png",
+    "name": "Oil",
+    "tags": [
+      "car",
+      "oil",
+      "pressure",
+      "engine"
+    ]
+  },
+  {
+    "path": "Hood_Open.png",
+    "name": "Hood Open",
+    "tags": [
+      "car",
+      "hood",
+      "bonnet",
+      "open"
+    ]
+  },
+  {
+    "path": "Trunk_Open.png",
+    "name": "Trunk Open",
+    "tags": [
+      "car",
+      "trunk",
+      "boot",
+      "open"
+    ]
+  },
+  {
+    "path": "Spray_Gun.png",
+    "name": "Spray Gun",
+    "tags": [
+      "car",
+      "paint",
+      "livery",
+      "spray"
+    ]
+  },
+  {
+    "path": "Pedals.png",
+    "name": "Pedals",
+    "tags": [
+      "car",
+      "pedals",
+      "throttle",
+      "brake",
+      "clutch"
+    ]
+  },
+  {
+    "path": "Piston.png",
+    "name": "Piston",
+    "tags": [
+      "car",
+      "piston",
+      "engine"
+    ]
+  },
+  {
+    "path": "Radio.png",
+    "name": "Radio",
+    "tags": [
+      "car",
+      "radio",
+      "audio",
+      "team radio"
+    ]
+  },
+  {
+    "path": "Radio_Plus.png",
+    "name": "Radio +",
+    "tags": [
+      "car",
+      "radio",
+      "audio",
+      "team radio",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Radio_Minus.png",
+    "name": "Radio −",
+    "tags": [
+      "car",
+      "radio",
+      "audio",
+      "team radio",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Mirror_Rearview.png",
+    "name": "Rearview Mirror",
+    "tags": [
+      "car",
+      "mirror",
+      "rearview"
+    ]
+  },
+  {
+    "path": "Mirror_Left.png",
+    "name": "Left Mirror",
+    "tags": [
+      "car",
+      "mirror",
+      "left"
+    ]
+  },
+  {
+    "path": "Mirror_Right.png",
+    "name": "Right Mirror",
+    "tags": [
+      "car",
+      "mirror",
+      "right"
+    ]
+  },
+  {
+    "path": "Repair.png",
+    "name": "Repair",
+    "tags": [
+      "car",
+      "repair",
+      "wrench",
+      "damage"
+    ]
+  },
+  {
+    "path": "Service.png",
+    "name": "Service",
+    "tags": [
+      "car",
+      "service",
+      "maintenance",
+      "pit"
+    ]
+  },
+  {
+    "path": "Road.png",
+    "name": "Road",
+    "tags": [
+      "car",
+      "road",
+      "track"
+    ]
+  },
+  {
+    "path": "Racing_Seat.png",
+    "name": "Racing Seat",
+    "tags": [
+      "car",
+      "seat",
+      "harness",
+      "racing"
+    ]
+  },
+  {
+    "path": "Seat.png",
+    "name": "Seat",
+    "tags": [
+      "car",
+      "seat"
+    ]
+  },
+  {
+    "path": "Seatbelt.png",
+    "name": "Seatbelt",
+    "tags": [
+      "car",
+      "safety",
+      "seatbelt"
+    ]
+  },
+  {
+    "path": "Ice_Warning.png",
+    "name": "Ice Warning",
+    "tags": [
+      "car",
+      "ice",
+      "snow",
+      "cold",
+      "weather"
+    ]
+  },
+  {
+    "path": "Lug_Wrench.png",
+    "name": "Lug Wrench",
+    "tags": [
+      "car",
+      "wrench",
+      "wheel",
+      "tire"
+    ]
+  },
+  {
+    "path": "Lug_Wrench_2.png",
+    "name": "Lug Wrench 2",
+    "tags": [
+      "car",
+      "wrench",
+      "wheel",
+      "tire"
+    ]
+  },
+  {
+    "path": "Spark_Plug.png",
+    "name": "Spark Plug",
+    "tags": [
+      "car",
+      "spark plug",
+      "ignition",
+      "engine"
+    ]
+  },
+  {
+    "path": "Spark_Plug_Plus.png",
+    "name": "Spark Plug +",
+    "tags": [
+      "car",
+      "spark plug",
+      "ignition",
+      "engine",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Spark_Plug_Minus.png",
+    "name": "Spark Plug −",
+    "tags": [
+      "car",
+      "spark plug",
+      "ignition",
+      "engine",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Speedometer.png",
+    "name": "Speedometer",
+    "tags": [
+      "car",
+      "speed",
+      "gauge",
+      "pit limiter"
+    ]
+  },
+  {
+    "path": "Speedometer_Plus.png",
+    "name": "Speedometer +",
+    "tags": [
+      "car",
+      "speed",
+      "gauge",
+      "pit limiter",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Speedometer_Minus.png",
+    "name": "Speedometer −",
+    "tags": [
+      "car",
+      "speed",
+      "gauge",
+      "pit limiter",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Checkered_Flag.png",
+    "name": "Checkered Flag",
+    "tags": [
+      "car",
+      "flag",
+      "race",
+      "start",
+      "finish"
+    ]
+  },
+  {
+    "path": "Steering_Wheel_1.png",
+    "name": "Steering Wheel 1",
+    "tags": [
+      "car",
+      "steering",
+      "wheel"
+    ]
+  },
+  {
+    "path": "Steering_Wheel_2.png",
+    "name": "Steering Wheel 2",
+    "tags": [
+      "car",
+      "steering",
+      "wheel"
+    ]
+  },
+  {
+    "path": "Steering_Wheel_3.png",
+    "name": "Racing Wheel",
+    "tags": [
+      "car",
+      "steering",
+      "wheel",
+      "racing"
+    ]
+  },
+  {
+    "path": "Suspension.png",
+    "name": "Suspension",
+    "tags": [
+      "car",
+      "suspension",
+      "spring"
+    ]
+  },
+  {
+    "path": "Shock_Absorber.png",
+    "name": "Shock Absorber",
+    "tags": [
+      "car",
+      "suspension",
+      "damper",
+      "coilover"
+    ]
+  },
+  {
+    "path": "Coolant_Temperature.png",
+    "name": "Coolant Temperature",
+    "tags": [
+      "car",
+      "temperature",
+      "coolant",
+      "dashboard"
+    ]
+  },
+  {
+    "path": "Tire_Pressure.png",
+    "name": "Tire Pressure",
+    "tags": [
+      "car",
+      "tire",
+      "pressure",
+      "tpms"
+    ]
+  },
+  {
+    "path": "Hazard_On.png",
+    "name": "Hazard Warning (on)",
+    "tags": [
+      "car",
+      "hazard",
+      "warning",
+      "triangle",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Hazard_Off.png",
+    "name": "Hazard Warning (off)",
+    "tags": [
+      "car",
+      "hazard",
+      "warning",
+      "triangle",
+      "off"
+    ]
+  },
+  {
+    "path": "Car_Wash.png",
+    "name": "Car Wash",
+    "tags": [
+      "car",
+      "wash",
+      "clean"
+    ]
+  },
+  {
+    "path": "Wheel.png",
+    "name": "Wheel",
+    "tags": [
+      "car",
+      "wheel",
+      "tire",
+      "rim"
+    ]
+  },
+  {
+    "path": "Windscreen_Wiper.png",
+    "name": "Windscreen Wiper",
+    "tags": [
+      "car",
+      "wiper",
+      "windscreen",
+      "rain"
+    ]
+  },
+  {
+    "path": "Windscreen_Wiper_On.png",
+    "name": "Windscreen Wiper (on)",
+    "tags": [
+      "car",
+      "wiper",
+      "windscreen",
+      "rain",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "Windscreen_Wiper_Off.png",
+    "name": "Windscreen Wiper (off)",
+    "tags": [
+      "car",
+      "wiper",
+      "windscreen",
+      "rain",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Windscreen_Wiper_Plus.png",
+    "name": "Windscreen Wiper +",
+    "tags": [
+      "car",
+      "wiper",
+      "windscreen",
+      "rain",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Windscreen_Wiper_Minus.png",
+    "name": "Windscreen Wiper −",
+    "tags": [
+      "car",
+      "wiper",
+      "windscreen",
+      "rain",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Defrost_Front.png",
+    "name": "Front Defrost",
+    "tags": [
+      "car",
+      "defrost",
+      "windscreen",
+      "climate"
+    ]
+  },
+  {
+    "path": "Washer_Fluid.png",
+    "name": "Washer Fluid",
+    "tags": [
+      "car",
+      "washer",
+      "windscreen"
+    ]
+  },
+  {
+    "path": "Wiper_Blade.png",
+    "name": "Wiper Blade",
+    "tags": [
+      "car",
+      "wiper",
+      "blade"
+    ]
+  },
+  {
+    "path": "Pit_Limiter.png",
+    "name": "Pit Limiter",
+    "tags": [
+      "car",
+      "pit",
+      "limiter",
+      "speed",
+      "sim racing"
+    ]
+  },
+  {
+    "path": "Pit_Limiter_On.png",
+    "name": "Pit Limiter (on)",
+    "tags": [
+      "car",
+      "pit",
+      "limiter",
+      "speed",
+      "sim racing",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "Pit_Limiter_Off.png",
+    "name": "Pit Limiter (off)",
+    "tags": [
+      "car",
+      "pit",
+      "limiter",
+      "speed",
+      "sim racing",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Pit_Board_Box.png",
+    "name": "Pit Board BOX",
+    "tags": [
+      "car",
+      "pit",
+      "box",
+      "pit stop",
+      "sim racing"
+    ]
+  },
+  {
+    "path": "DRS.png",
+    "name": "DRS",
+    "tags": [
+      "car",
+      "drs",
+      "wing",
+      "overtake",
+      "sim racing"
+    ]
+  },
+  {
+    "path": "DRS_On.png",
+    "name": "DRS (on)",
+    "tags": [
+      "car",
+      "drs",
+      "wing",
+      "overtake",
+      "sim racing",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "DRS_Off.png",
+    "name": "DRS (off)",
+    "tags": [
+      "car",
+      "drs",
+      "wing",
+      "overtake",
+      "sim racing",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Engine_Start_Stop.png",
+    "name": "Engine Start / Stop",
+    "tags": [
+      "car",
+      "ignition",
+      "start",
+      "engine",
+      "power"
+    ]
+  },
+  {
+    "path": "Engine_Start_Stop_On.png",
+    "name": "Engine Start / Stop (on)",
+    "tags": [
+      "car",
+      "ignition",
+      "start",
+      "engine",
+      "power",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "Engine_Start_Stop_Off.png",
+    "name": "Engine Start / Stop (off)",
+    "tags": [
+      "car",
+      "ignition",
+      "start",
+      "engine",
+      "power",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Tire_Soft.png",
+    "name": "Tire Soft",
+    "tags": [
+      "car",
+      "tire",
+      "compound",
+      "soft",
+      "pit"
+    ]
+  },
+  {
+    "path": "Tire_Medium.png",
+    "name": "Tire Medium",
+    "tags": [
+      "car",
+      "tire",
+      "compound",
+      "medium",
+      "pit"
+    ]
+  },
+  {
+    "path": "Tire_Hard.png",
+    "name": "Tire Hard",
+    "tags": [
+      "car",
+      "tire",
+      "compound",
+      "hard",
+      "pit"
+    ]
+  },
+  {
+    "path": "Tire_Intermediate.png",
+    "name": "Tire Intermediate",
+    "tags": [
+      "car",
+      "tire",
+      "compound",
+      "intermediate",
+      "rain"
+    ]
+  },
+  {
+    "path": "Tire_Wet.png",
+    "name": "Tire Wet",
+    "tags": [
+      "car",
+      "tire",
+      "compound",
+      "wet",
+      "rain"
+    ]
+  },
+  {
+    "path": "Flag_Green.png",
+    "name": "Green Flag",
+    "tags": [
+      "car",
+      "flag",
+      "green",
+      "race"
+    ]
+  },
+  {
+    "path": "Flag_Yellow.png",
+    "name": "Yellow Flag",
+    "tags": [
+      "car",
+      "flag",
+      "yellow",
+      "caution"
+    ]
+  },
+  {
+    "path": "Flag_Blue.png",
+    "name": "Blue Flag",
+    "tags": [
+      "car",
+      "flag",
+      "blue",
+      "lapped"
+    ]
+  },
+  {
+    "path": "Flag_Red.png",
+    "name": "Red Flag",
+    "tags": [
+      "car",
+      "flag",
+      "red",
+      "stop"
+    ]
+  },
+  {
+    "path": "Flag_White.png",
+    "name": "White Flag",
+    "tags": [
+      "car",
+      "flag",
+      "white",
+      "last lap"
+    ]
+  },
+  {
+    "path": "Flag_Black.png",
+    "name": "Black Flag",
+    "tags": [
+      "car",
+      "flag",
+      "black",
+      "penalty"
+    ]
+  },
+  {
+    "path": "Stopwatch.png",
+    "name": "Stopwatch / Lap Timer",
+    "tags": [
+      "car",
+      "timer",
+      "lap",
+      "stopwatch"
+    ]
+  },
+  {
+    "path": "Leaderboard.png",
+    "name": "Leaderboard",
+    "tags": [
+      "car",
+      "position",
+      "standings",
+      "podium"
+    ]
+  },
+  {
+    "path": "Microphone.png",
+    "name": "Microphone / Push to Talk",
+    "tags": [
+      "car",
+      "mic",
+      "voice",
+      "push to talk",
+      "chat"
+    ]
+  },
+  {
+    "path": "Side_Lights_On.png",
+    "name": "Side / Position Lights (on)",
+    "tags": [
+      "car",
+      "lights",
+      "position",
+      "parking lights",
+      "side lights",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Side_Lights_Off.png",
+    "name": "Side / Position Lights (off)",
+    "tags": [
+      "car",
+      "lights",
+      "position",
+      "parking lights",
+      "side lights",
+      "off"
+    ]
+  },
+  {
+    "path": "Rear_Fog_Light_On.png",
+    "name": "Rear Fog / Rain Light (on)",
+    "tags": [
+      "car",
+      "lights",
+      "fog",
+      "rain light",
+      "rear",
+      "on",
+      "lit"
+    ]
+  },
+  {
+    "path": "Rear_Fog_Light_Off.png",
+    "name": "Rear Fog / Rain Light (off)",
+    "tags": [
+      "car",
+      "lights",
+      "fog",
+      "rain light",
+      "rear",
+      "off"
+    ]
+  },
+  {
+    "path": "Rear_Defrost.png",
+    "name": "Rear Defrost",
+    "tags": [
+      "car",
+      "defrost",
+      "rear window",
+      "climate"
+    ]
+  },
+  {
+    "path": "Cruise_Control.png",
+    "name": "Cruise Control",
+    "tags": [
+      "car",
+      "cruise",
+      "speed",
+      "regulator"
+    ]
+  },
+  {
+    "path": "Cruise_Control_On.png",
+    "name": "Cruise Control (on)",
+    "tags": [
+      "car",
+      "cruise",
+      "speed",
+      "regulator",
+      "on",
+      "active"
+    ]
+  },
+  {
+    "path": "Cruise_Control_Off.png",
+    "name": "Cruise Control (off)",
+    "tags": [
+      "car",
+      "cruise",
+      "speed",
+      "regulator",
+      "off",
+      "disabled"
+    ]
+  },
+  {
+    "path": "Cruise_Control_Plus.png",
+    "name": "Cruise Control +",
+    "tags": [
+      "car",
+      "cruise",
+      "speed",
+      "regulator",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Cruise_Control_Minus.png",
+    "name": "Cruise Control −",
+    "tags": [
+      "car",
+      "cruise",
+      "speed",
+      "regulator",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Hybrid_ERS.png",
+    "name": "Hybrid / ERS",
+    "tags": [
+      "car",
+      "ers",
+      "hybrid",
+      "battery",
+      "deploy"
+    ]
+  },
+  {
+    "path": "Hybrid_ERS_Plus.png",
+    "name": "Hybrid / ERS +",
+    "tags": [
+      "car",
+      "ers",
+      "hybrid",
+      "battery",
+      "deploy",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Hybrid_ERS_Minus.png",
+    "name": "Hybrid / ERS −",
+    "tags": [
+      "car",
+      "ers",
+      "hybrid",
+      "battery",
+      "deploy",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Replay.png",
+    "name": "Replay",
+    "tags": [
+      "car",
+      "replay",
+      "rewind",
+      "instant replay"
+    ]
+  },
+  {
+    "path": "Telemetry.png",
+    "name": "Telemetry",
+    "tags": [
+      "car",
+      "telemetry",
+      "data",
+      "graph"
+    ]
+  },
+  {
+    "path": "Weather_Rain.png",
+    "name": "Rain",
+    "tags": [
+      "car",
+      "weather",
+      "rain"
+    ]
+  },
+  {
+    "path": "Helmet.png",
+    "name": "Helmet",
+    "tags": [
+      "car",
+      "helmet",
+      "driver",
+      "driver swap"
+    ]
+  },
+  {
+    "path": "MFD_Up.png",
+    "name": "MFD Up",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "up",
+      "navigation"
+    ]
+  },
+  {
+    "path": "MFD_Down.png",
+    "name": "MFD Down",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "down",
+      "navigation"
+    ]
+  },
+  {
+    "path": "MFD_Left.png",
+    "name": "MFD Left",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "left",
+      "navigation"
+    ]
+  },
+  {
+    "path": "MFD_Right.png",
+    "name": "MFD Right",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "right",
+      "navigation"
+    ]
+  },
+  {
+    "path": "MFD_Enter.png",
+    "name": "MFD Enter / OK",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "enter",
+      "ok",
+      "confirm"
+    ]
+  },
+  {
+    "path": "MFD_Back.png",
+    "name": "MFD Back",
+    "tags": [
+      "car",
+      "mfd",
+      "menu",
+      "back",
+      "return"
+    ]
+  },
+  {
+    "path": "MFD_Pit.png",
+    "name": "MFD Pit Page",
+    "tags": [
+      "car",
+      "mfd",
+      "pit",
+      "page"
+    ]
+  },
+  {
+    "path": "MFD_Strategy.png",
+    "name": "MFD Strategy Page",
+    "tags": [
+      "car",
+      "mfd",
+      "strategy",
+      "page"
+    ]
+  },
+  {
+    "path": "MFD_Electronics.png",
+    "name": "MFD Electronics Page",
+    "tags": [
+      "car",
+      "mfd",
+      "electronics",
+      "page"
+    ]
+  },
+  {
+    "path": "Tires_Change_All.png",
+    "name": "Change All Tires",
+    "tags": [
+      "car",
+      "pit",
+      "tires",
+      "change",
+      "all"
+    ]
+  },
+  {
+    "path": "Tires_Change_Front.png",
+    "name": "Change Front Tires",
+    "tags": [
+      "car",
+      "pit",
+      "tires",
+      "front"
+    ]
+  },
+  {
+    "path": "Tires_Change_Rear.png",
+    "name": "Change Rear Tires",
+    "tags": [
+      "car",
+      "pit",
+      "tires",
+      "rear"
+    ]
+  },
+  {
+    "path": "Tires_Change_Left.png",
+    "name": "Change Left Tires",
+    "tags": [
+      "car",
+      "pit",
+      "tires",
+      "left"
+    ]
+  },
+  {
+    "path": "Tires_Change_Right.png",
+    "name": "Change Right Tires",
+    "tags": [
+      "car",
+      "pit",
+      "tires",
+      "right"
+    ]
+  },
+  {
+    "path": "Repair_Bodywork.png",
+    "name": "Repair Bodywork",
+    "tags": [
+      "car",
+      "pit",
+      "repair",
+      "bodywork",
+      "damage"
+    ]
+  },
+  {
+    "path": "Repair_Suspension.png",
+    "name": "Repair Suspension",
+    "tags": [
+      "car",
+      "pit",
+      "repair",
+      "suspension"
+    ]
+  },
+  {
+    "path": "Driver_Swap.png",
+    "name": "Driver Swap",
+    "tags": [
+      "car",
+      "pit",
+      "driver",
+      "swap",
+      "endurance"
+    ]
+  },
+  {
+    "path": "Camera_Cockpit.png",
+    "name": "Cockpit Camera",
+    "tags": [
+      "car",
+      "camera",
+      "view",
+      "cockpit"
+    ]
+  },
+  {
+    "path": "Camera_Bonnet.png",
+    "name": "Bonnet Camera",
+    "tags": [
+      "car",
+      "camera",
+      "view",
+      "bonnet",
+      "hood"
+    ]
+  },
+  {
+    "path": "Camera_Chase.png",
+    "name": "Chase Camera",
+    "tags": [
+      "car",
+      "camera",
+      "view",
+      "chase"
+    ]
+  },
+  {
+    "path": "Camera_TV.png",
+    "name": "TV Camera",
+    "tags": [
+      "car",
+      "camera",
+      "view",
+      "tv",
+      "replay"
+    ]
+  },
+  {
+    "path": "Camera_Next.png",
+    "name": "Next Camera",
+    "tags": [
+      "car",
+      "camera",
+      "view",
+      "cycle"
+    ]
+  },
+  {
+    "path": "Look_Left.png",
+    "name": "Look Left",
+    "tags": [
+      "car",
+      "look",
+      "view",
+      "left"
+    ]
+  },
+  {
+    "path": "Look_Right.png",
+    "name": "Look Right",
+    "tags": [
+      "car",
+      "look",
+      "view",
+      "right"
+    ]
+  },
+  {
+    "path": "Look_Back.png",
+    "name": "Look Back",
+    "tags": [
+      "car",
+      "look",
+      "view",
+      "back",
+      "rear"
+    ]
+  },
+  {
+    "path": "HUD_Toggle.png",
+    "name": "HUD Toggle",
+    "tags": [
+      "car",
+      "hud",
+      "overlay",
+      "display"
+    ]
+  },
+  {
+    "path": "FFB.png",
+    "name": "Force Feedback",
+    "tags": [
+      "car",
+      "ffb",
+      "force feedback",
+      "wheel"
+    ]
+  },
+  {
+    "path": "FFB_Plus.png",
+    "name": "Force Feedback +",
+    "tags": [
+      "car",
+      "ffb",
+      "force feedback",
+      "wheel",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "FFB_Minus.png",
+    "name": "Force Feedback −",
+    "tags": [
+      "car",
+      "ffb",
+      "force feedback",
+      "wheel",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Engine_Map.png",
+    "name": "Engine Map",
+    "tags": [
+      "car",
+      "engine map",
+      "map",
+      "mode",
+      "ecu"
+    ]
+  },
+  {
+    "path": "Engine_Map_Plus.png",
+    "name": "Engine Map +",
+    "tags": [
+      "car",
+      "engine map",
+      "map",
+      "mode",
+      "ecu",
+      "plus",
+      "increase"
+    ]
+  },
+  {
+    "path": "Engine_Map_Minus.png",
+    "name": "Engine Map −",
+    "tags": [
+      "car",
+      "engine map",
+      "map",
+      "mode",
+      "ecu",
+      "minus",
+      "decrease"
+    ]
+  },
+  {
+    "path": "Chat_Thanks.png",
+    "name": "Chat: Thanks",
+    "tags": [
+      "car",
+      "chat",
+      "message",
+      "thanks"
+    ]
+  },
+  {
+    "path": "Chat_Sorry.png",
+    "name": "Chat: Sorry",
+    "tags": [
+      "car",
+      "chat",
+      "message",
+      "sorry"
+    ]
+  },
+  {
+    "path": "Chat_Go_Ahead.png",
+    "name": "Chat: Go Ahead",
+    "tags": [
+      "car",
+      "chat",
+      "message",
+      "go ahead"
+    ]
+  },
+  {
+    "path": "Chat_Pass_Left.png",
+    "name": "Chat: Pass Left",
+    "tags": [
+      "car",
+      "chat",
+      "message",
+      "pass",
+      "left"
+    ]
+  },
+  {
+    "path": "Chat_Pass_Right.png",
+    "name": "Chat: Pass Right",
+    "tags": [
+      "car",
+      "chat",
+      "message",
+      "pass",
+      "right"
+    ]
+  },
+  {
+    "path": "Push_To_Pass.png",
+    "name": "Push to Pass",
+    "tags": [
+      "car",
+      "p2p",
+      "push to pass",
+      "overtake",
+      "boost"
+    ]
+  },
+  {
+    "path": "Headlight_Flash.png",
+    "name": "Headlight Flash",
+    "tags": [
+      "car",
+      "lights",
+      "flash",
+      "pass"
+    ]
+  },
+  {
+    "path": "Pause.png",
+    "name": "Pause",
+    "tags": [
+      "car",
+      "pause",
+      "menu"
+    ]
+  },
+  {
+    "path": "Escape.png",
+    "name": "Escape / Menu",
+    "tags": [
+      "car",
+      "escape",
+      "esc",
+      "menu"
+    ]
+  },
+  {
+    "path": "Blank_Frame.png",
+    "name": "Blank Frame",
+    "tags": [
+      "car",
+      "blank",
+      "frame",
+      "label"
+    ]
+  },
+  {
+    "path": "Blank_Header.png",
+    "name": "Blank With Header",
+    "tags": [
+      "car",
+      "blank",
+      "header",
+      "label"
+    ]
+  },
+  {
+    "path": "Blank_Button.png",
+    "name": "Blank Button",
+    "tags": [
+      "car",
+      "blank",
+      "button",
+      "button box"
+    ]
+  },
+  {
+    "path": "Blank_Button_Red.png",
+    "name": "Blank Button Red",
+    "tags": [
+      "car",
+      "blank",
+      "button",
+      "red",
+      "button box"
+    ]
+  },
+  {
+    "path": "Blank_Button_Green.png",
+    "name": "Blank Button Green",
+    "tags": [
+      "car",
+      "blank",
+      "button",
+      "green",
+      "button box"
+    ]
+  },
+  {
+    "path": "Toggle_Switch_On.png",
+    "name": "Toggle Switch On",
+    "tags": [
+      "car",
+      "toggle",
+      "switch",
+      "on",
+      "button box"
+    ]
+  },
+  {
+    "path": "Toggle_Switch_Off.png",
+    "name": "Toggle Switch Off",
+    "tags": [
+      "car",
+      "toggle",
+      "switch",
+      "off",
+      "button box"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Left_Blink.gif",
+    "name": "Turn Signal Left (blinking)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "left",
+      "arrow",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Turn_Signal_Right_Blink.gif",
+    "name": "Turn Signal Right (blinking)",
+    "tags": [
+      "car",
+      "indicator",
+      "blinker",
+      "right",
+      "arrow",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Hazard_Blink.gif",
+    "name": "Hazard Warning (blinking)",
+    "tags": [
+      "car",
+      "hazard",
+      "warning",
+      "triangle",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Brake_Warning_Blink.gif",
+    "name": "Brake Warning (blinking)",
+    "tags": [
+      "car",
+      "brake",
+      "warning",
+      "dashboard",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Battery_Blink.gif",
+    "name": "Battery (blinking)",
+    "tags": [
+      "car",
+      "battery",
+      "electric",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Oil_Pressure_Blink.gif",
+    "name": "Oil (blinking)",
+    "tags": [
+      "car",
+      "oil",
+      "pressure",
+      "engine",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Coolant_Temperature_Blink.gif",
+    "name": "Coolant Temperature (blinking)",
+    "tags": [
+      "car",
+      "temperature",
+      "coolant",
+      "dashboard",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "ABS_Blink.gif",
+    "name": "ABS (blinking)",
+    "tags": [
+      "car",
+      "abs",
+      "brake",
+      "warning",
+      "dashboard",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "ESP_Blink.gif",
+    "name": "ESP / Stability Control (blinking)",
+    "tags": [
+      "car",
+      "esp",
+      "stability",
+      "dashboard",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Engine_Blink.gif",
+    "name": "Engine (blinking)",
+    "tags": [
+      "car",
+      "engine",
+      "motor",
+      "check engine",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Tire_Pressure_Blink.gif",
+    "name": "Tire Pressure (blinking)",
+    "tags": [
+      "car",
+      "tire",
+      "pressure",
+      "tpms",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Bulb_Failure_Blink.gif",
+    "name": "Bulb Failure (blinking)",
+    "tags": [
+      "car",
+      "light",
+      "bulb",
+      "warning",
+      "dashboard",
+      "blinking",
+      "animated"
+    ]
+  },
+  {
+    "path": "Ice_Warning_Blink.gif",
+    "name": "Ice Warning (blinking)",
+    "tags": [
+      "car",
+      "ice",
+      "snow",
+      "cold",
+      "weather",
+      "blinking",
+      "animated"
+    ]
+  }
+]
